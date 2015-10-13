@@ -6,4 +6,4 @@
 4. Unzip the files on your PC or Android device.
 5. Place the files found in the _beatmaps_ folder inside the _\<path to beatmaps\>/beatmaps_ folder of the app.
 
- Regarding the location of the application folders, please refer to [the wiki](https://github.com/kbz/SSFTrain/wiki/Screens%20and%20Navigation)
+ Regarding the location of the application folders, please refer to [the wiki](https://github.com/kbz/SSTrain/wiki/Screens-and-Navigation)
