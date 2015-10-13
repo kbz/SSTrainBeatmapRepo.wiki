@@ -1,1 +1,1 @@
-Please refer to: [SSTrain repo](kbz/SSTrain/wiki/Beatmap-Format)
+Please refer to: [SSTrain repo](https://github.com/kbz/SSTrain/wiki/Beatmap-Format)
