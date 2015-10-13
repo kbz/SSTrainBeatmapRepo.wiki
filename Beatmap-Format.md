@@ -1,0 +1,1 @@
+Please refer to: [SSTrain repo](kbz/SSTrain/wiki/Beatmap-Format)
