@@ -9,4 +9,4 @@
  Regarding the location of the application folders, please refer to [the wiki](https://github.com/kbz/SSTrain/wiki/Screens-and-Navigation)
 
 ### About soundfiles:
-I won't include any soundfiles along with the beatmaps as that would potentially violate copyrights. However, as a hint, [Spoiler](/s "nyaa has some")
+I won't include any soundfiles along with the beatmaps as that would potentially violate copyrights. However, as a hint, [spoiler]nyaa has them.[/spoiler]
