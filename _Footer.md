@@ -1,0 +1,1 @@
+[Frequently Asked Questions](https://github.com/kbz/SSTrain/wiki/Frequently-Asked-Questions)
