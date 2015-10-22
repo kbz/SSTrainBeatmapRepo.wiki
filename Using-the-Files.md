@@ -4,9 +4,9 @@
 2. Close the app.
 3. [Download](https://github.com/kbz/SSTrainBeatmapRepo/archive/master.zip) the beatmaps
 4. Unzip the files on your PC or Android device.
-5. Place the files found in the _beatmaps_ folder inside the _\<path to beatmaps\>/beatmaps_ folder of the app.
+5. Place the files found in the _SSTrainBeatmapRepo-master/beatmaps_ folder into the _\<path to beatmaps\>/beatmaps_ folder of the app.
 
- Regarding the location of the application folders, please refer to [the wiki](https://github.com/kbz/SSTrain/wiki/Screens-and-Navigation)
+* Regarding the location of the application folders, please refer to [the wiki](https://github.com/kbz/SSTrain/wiki/Screens-and-Navigation)
 
 ### About soundfiles:
 I won't include any soundfiles along with the beatmaps as that would potentially violate copyrights. However, as a hint, you should be able to find them on nyaa.
